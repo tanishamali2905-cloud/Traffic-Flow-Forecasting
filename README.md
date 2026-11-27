@@ -39,4 +39,8 @@ See [backend/API_CONTRACT.md](backend/API_CONTRACT.md) for full endpoint docs.
 - **ML:** Python 3, PyTorch, ONNX
 - **Backend:** Node.js, Express, MongoDB (Mongoose), onnxruntime-node
 - **Weather:** Open-Meteo API (free, no key)
+
+- ## Project Maintainer
+- Maintained by: Tanisha Mali
+- Original Project Credit: Bhavishya Katare
 - **Target:** Render Free Tier (512 MB RAM)
